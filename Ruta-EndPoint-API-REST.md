@@ -1,3 +1,4 @@
 ```javascript
-var t = require('hola');
+var s = "JavaScript syntax highlighting";
+alert(s);
 ```
