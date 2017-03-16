@@ -1,3 +1,3 @@
-'''javascript
+```javascript
 var t = require('hola');
-'''
+```
